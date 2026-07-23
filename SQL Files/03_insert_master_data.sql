@@ -1,0 +1,62 @@
+INSERT INTO Cities (city_name, state) VALUES
+('Chennai', 'Tamil Nadu'),
+('Coimbatore', 'Tamil Nadu'),
+('Madurai', 'Tamil Nadu'),
+('Tiruchirappalli', 'Tamil Nadu'),
+('Salem', 'Tamil Nadu'),
+('Erode', 'Tamil Nadu'),
+('Tiruppur', 'Tamil Nadu'),
+('Vellore', 'Tamil Nadu'),
+('Thanjavur', 'Tamil Nadu'),
+('Tirunelveli', 'Tamil Nadu'),
+('Bengaluru', 'Karnataka'),
+('Mysuru', 'Karnataka'),
+('Hyderabad', 'Telangana'),
+('Visakhapatnam', 'Andhra Pradesh'),
+('Vijayawada', 'Andhra Pradesh'),
+('Kochi', 'Kerala'),
+('Thiruvananthapuram', 'Kerala'),
+('Mumbai', 'Maharashtra'),
+('Pune', 'Maharashtra'),
+('Ahmedabad', 'Gujarat');
+
+INSERT INTO Categories (category_name) VALUES
+('South Indian'),
+('North Indian'),
+('Chinese'),
+('Pizza'),
+('Burger'),
+('Biryani'),
+('Fast Food'),
+('Desserts'),
+('Beverages'),
+('Sandwiches');
+
+INSERT INTO Order_Status (status_name) VALUES
+('Placed'),
+('Preparing'),
+('Out for Delivery'),
+('Delivered'),
+('Cancelled');
+
+INSERT INTO Coupons (coupon_code, discount_percent, expiry_date) VALUES
+('WELCOME10',10,'2027-12-31'),
+('SAVE20',20,'2027-12-31'),
+('FIRST50',50,'2027-12-31'),
+('FOOD15',15,'2027-12-31'),
+('HUNGRY25',25,'2027-12-31'),
+('MEAL30',30,'2027-12-31'),
+('SUPER10',10,'2027-12-31'),
+('SAVE15',15,'2027-12-31'),
+('BIG20',20,'2027-12-31'),
+('HOT30',30,'2027-12-31'),
+('FEST40',40,'2027-12-31'),
+('FREEDEL',5,'2027-12-31'),
+('QUICK10',10,'2027-12-31'),
+('BONUS15',15,'2027-12-31'),
+('YUMMY20',20,'2027-12-31'),
+('SPECIAL25',25,'2027-12-31'),
+('SUPER30',30,'2027-12-31'),
+('HAPPY35',35,'2027-12-31'),
+('MEGA40',40,'2027-12-31'),
+('ULTIMATE50',50,'2027-12-31');

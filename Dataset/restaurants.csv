@@ -1,0 +1,101 @@
+restaurant_id,restaurant_name,owner_name,phone,address,city_id,rating,opening_time,closing_time
+1,Grill House,Raghu,7748577275,"83/1, Prajapat Colony",1,4.9,09:00:00,22:00:00
+2,Burger King,Naveen,6404056457,"W-728, Singh Colony",4,4.1,09:00:00,22:00:00
+3,Sangeetha,Srinivasan,9771674111,"214, Khatri Cross",7,4.3,09:00:00,22:00:00
+4,FreshMenu,Elango,6139331120,"A-585, Banerjee Marg",1,5,09:00:00,22:00:00
+5,Ibaco,Mukesh,8199882793,"B-886, Gandhi Marg",10,3.7,09:00:00,22:00:00
+6,Food Junction,Abhishek,6996931730,"27/7, Ganaka Cross",7,4.2,09:00:00,22:00:00
+7,Grill House,Shankar,9969455842,"H-135, Panicker Marg",8,4.9,09:00:00,22:00:00
+8,Spice Kitchen,Nandakumar,7717920914,"H-136, Jha Marg",11,4.3,09:00:00,22:00:00
+9,A2B,Narayanan,7777583827,"84, Ahuja Colony",11,3.6,09:00:00,22:00:00
+10,Absolute Barbecues,Karunakaran,8502283072,"37/4, Trivedi Layout",12,4.4,09:00:00,22:00:00
+11,Amma Mess,Pradeep,6586156725,"J-824, Nambeesan Layout",11,4.2,09:00:00,22:00:00
+12,Domino's Pizza,Raghavan,6472432229,"A-573, Joshi Layout",18,4.3,09:00:00,22:00:00
+13,Baskin Robbins,Velmurugan,9539406137,"150, Bhattathiri Colony",7,3.8,09:00:00,22:00:00
+14,Hotel Gnanam,Anand,8283085553,"3/20, Malik Marg",7,3.6,09:00:00,22:00:00
+15,Saravana Bhavan,Kailash,8688044422,"58/17, Jain Street",15,4.9,09:00:00,22:00:00
+16,Baskin Robbins,Harish,7579611984,"2, Mehra Cross",2,5,09:00:00,22:00:00
+17,Hotel Sri Krishna,Ramesh Kumar,8334520549,"159, Bhadresha Layout",18,5,09:00:00,22:00:00
+18,The Belgian Waffle Co,Loganathan,8493909809,"129, Pandey Layout",4,4.6,09:00:00,22:00:00
+19,Spice Kitchen,Raghu,8945320372,"47/9, Tandon Colony",1,4.9,09:00:00,22:00:00
+20,SS Hyderabad Biryani,Palanisamy,6788495550,"K-249, Dubashi Marg",10,4,09:00:00,22:00:00
+21,Pizza Hut,Nithin,7297949720,"39, Sinha Marg",9,4.8,09:00:00,22:00:00
+22,Spice Kitchen,Shankar,9706809459,"68/5, Dhawan Marg",10,3.5,09:00:00,22:00:00
+23,Arun Ice Cream,Shankar,7791277684,"97/4, Desai Road",11,4.6,09:00:00,22:00:00
+24,Hotel Aryaas,Karunakaran,8099923124,"65/8, Patil Layout",1,4.6,09:00:00,22:00:00
+25,Amma Mess,Madhan,7510624346,"7/10, Reddy Road",9,4.7,09:00:00,22:00:00
+26,Absolute Barbecues,Narayanan,6483728138,"215, Jha Cross",4,4,09:00:00,22:00:00
+27,Oven Story Pizza,Raghavan,8492785289,"I-886, Menon Road",18,4,09:00:00,22:00:00
+28,The Belgian Waffle Co,Gopinath,6204462625,"C-340, Shukla Street",5,4,09:00:00,22:00:00
+29,Absolute Barbecues,Gokul,6582667035,"Q-400, Mukhopadhyay Street",16,4.6,09:00:00,22:00:00
+30,Grill House,Bala Murugan,9340166162,"X-797, Patil Cross",15,3.9,09:00:00,22:00:00
+31,Absolute Barbecues,Rohit,9359572666,"53/7, Chaturvedi Marg",9,3.5,09:00:00,22:00:00
+32,Behrouz Biryani,Aravindan,7248773769,"46/20, Menon Cross",12,3.9,09:00:00,22:00:00
+33,Dindigul Thalappakatti,Bharath,8235433270,"244, Menon Cross",4,4,09:00:00,22:00:00
+34,Subway,Senthil,8189930562,"V-850, Kocchar Nagar",11,4.6,09:00:00,22:00:00
+35,Arun Ice Cream,Vinoth Kumar,6538329527,"65, Patel Colony",18,3.9,09:00:00,22:00:00
+36,Barbeque Nation,Sriram,6589868747,"82/7, Dwivedi Cross",7,3.8,09:00:00,22:00:00
+37,Pizza Hut,Ganesh,7122971650,"249, Iyengar Colony",17,4.7,09:00:00,22:00:00
+38,Junior Kuppanna,Yuvaraj,8809092628,"39/6, Suthar Street",16,4.7,09:00:00,22:00:00
+39,The Belgian Waffle Co,Eswar,9154149443,"U-843, Prajapat Cross",18,4.4,09:00:00,22:00:00
+40,KFC,Sriram,7983267871,"C-110, Varrier Nagar",15,4,09:00:00,22:00:00
+41,Faasos,Nagarajan,8254784322,"78/10, Namboothiri Marg",13,3.8,09:00:00,22:00:00
+42,A2B,Yuvaraj,6565037981,"182, Dhawan Colony",12,4.3,09:00:00,22:00:00
+43,Chai Kings,Yuvaraj,8812974275,"69/10, Chaturvedi Marg",7,4,09:00:00,22:00:00
+44,Anjappar,Vimal,9654139581,"46/7, Suthar Marg",8,3.6,09:00:00,22:00:00
+45,Domino's Pizza,Chandran,7788442788,"7/3, Patil Cross",9,3.7,09:00:00,22:00:00
+46,Amma Mess,Ravichandran,8604645837,"Q-844, Mukhopadhyay Cross",14,4.1,09:00:00,22:00:00
+47,Amma Mess,Udhay Kumar,6191789589,"G-106, Desai Street",11,4.2,09:00:00,22:00:00
+48,Saravana Bhavan,Raghavan,8073236348,"99/8, Kocchar Marg",6,4.9,09:00:00,22:00:00
+49,A2B,Prem Kumar,8701237633,"9/3, Kakkar Colony",5,3.9,09:00:00,22:00:00
+50,Salem RR Biryani,Nandakumar,6034632703,"59/9, Trivedi Nagar",4,4.2,09:00:00,22:00:00
+51,Dindigul Thalappakatti,Narayanan,7613566083,"P-312, Malik Street",7,4.9,09:00:00,22:00:00
+52,Spice Kitchen,Ranjith,7437401810,"31/15, Jha Cross",9,3.8,09:00:00,22:00:00
+53,Spice Kitchen,Tharun,8990664278,"H-574, Mukhopadhyay Street",16,4.9,09:00:00,22:00:00
+54,The Cascade,Raghavan,9797104381,"242, Nayar Cross",5,4.8,09:00:00,22:00:00
+55,Cream Stone,Harish,6185287703,"87/3, Rana Layout",14,4.6,09:00:00,22:00:00
+56,Amma Mess,Harish,7736247570,"27, Desai Marg",17,5,09:00:00,22:00:00
+57,Chai Kings,Kabilan,9310239284,"T-798, Pothuvaal Nagar",8,4.2,09:00:00,22:00:00
+58,SS Hyderabad Biryani,Elango,6201164260,"124, Singh Layout",13,4.6,09:00:00,22:00:00
+59,Urban Bites,Varun,7308072242,"H-249, Panicker Street",2,4.8,09:00:00,22:00:00
+60,Absolute Barbecues,Kamal,7326392496,"150, Menon Road",6,3.8,09:00:00,22:00:00
+61,A2B,Rohit,6069165142,"67, Bhadresha Nagar",7,3.8,09:00:00,22:00:00
+62,Pizza Hut,Sakthivel,6245204616,"S-711, Bhat Colony",20,3.5,09:00:00,22:00:00
+63,Ibaco,Sarath,7869980035,"53/4, Marar Nagar",2,4.5,09:00:00,22:00:00
+64,Anjappar,Yuvaraj,7873803828,"41, Chaturvedi Layout",10,4,09:00:00,22:00:00
+65,Faasos,Mukesh,8123836483,"A-550, Verma Cross",17,3.8,09:00:00,22:00:00
+66,Salem RR Biryani,Jeevan,8197485340,"76/13, Mahajan Road",18,4.1,09:00:00,22:00:00
+67,Domino's Pizza,Abhishek,6869573127,"161, Mehrotra Cross",1,4.3,09:00:00,22:00:00
+68,Grill House,Kamal,8410097925,"E-253, Dubashi Layout",4,4.7,09:00:00,22:00:00
+69,FreshMenu,Karunakaran,7956748845,"8/1, Shah Road",14,3.5,09:00:00,22:00:00
+70,Absolute Barbecues,Kabilan,9648098535,"76/5, Varman Road",10,4.2,09:00:00,22:00:00
+71,Urban Bites,Palanisamy,7888256879,"N-721, Naik Nagar",2,3.8,09:00:00,22:00:00
+72,Baskin Robbins,Rajkumar,8685516437,"114, Mahajan Nagar",20,4.3,09:00:00,22:00:00
+73,Salem RR Biryani,Sridhar,8129617399,"W-847, Singh Marg",18,4,09:00:00,22:00:00
+74,Dindigul Thalappakatti,Mohan,7754239181,"M-203, Deshpande Street",8,4.6,09:00:00,22:00:00
+75,Dindigul Thalappakatti,Sakthivel,8218207508,"14/3, Varma Street",3,4.7,09:00:00,22:00:00
+76,Hotel Sri Krishna,Vimal,7018383263,"78/3, Jha Cross",11,4.4,09:00:00,22:00:00
+77,Sangeetha,Nithin,6192595828,"65, Reddy Nagar",9,4.4,09:00:00,22:00:00
+78,Junior Kuppanna,Aravindan,7630441905,"55/1, Chattopadhyay Cross",14,3.7,09:00:00,22:00:00
+79,Baskin Robbins,Karunakaran,7926262727,"41/18, Gill Nagar",13,4.1,09:00:00,22:00:00
+80,Hotel Aryaas,Nagarajan,9641371828,"93/14, Kaur Marg",4,4,09:00:00,22:00:00
+81,Tea Time,Mohan,6333339723,"88/17, Mishra Nagar",9,3.8,09:00:00,22:00:00
+82,Spice Kitchen,Vinoth Kumar,9161020929,"Y-811, Talwar Cross",16,4.7,09:00:00,22:00:00
+83,Behrouz Biryani,Murugan,6489163047,"198, Dhawan Marg",15,3.9,09:00:00,22:00:00
+84,Behrouz Biryani,Jagadeesh,8682659971,"P-839, Nambeesan Marg",14,4.7,09:00:00,22:00:00
+85,Cream Stone,Kannan,8126070148,"24/19, Mukhopadhyay Nagar",13,4.1,09:00:00,22:00:00
+86,SS Hyderabad Biryani,Hari Prasad,6574584682,"28/3, Kaul Cross",3,4.3,09:00:00,22:00:00
+87,Absolute Barbecues,Kannan,9467418647,"61, Nambeesan Marg",4,3.7,09:00:00,22:00:00
+88,Dindigul Thalappakatti,Koushik,6797384639,"209, Banerjee Layout",5,4.9,09:00:00,22:00:00
+89,Dindigul Thalappakatti,Sarath,7678981850,"V-338, Dhawan Cross",17,4.5,09:00:00,22:00:00
+90,Sangeetha,Vikram,6888382844,"79/1, Nehru Street",7,4.1,09:00:00,22:00:00
+91,McDonald's,Karthikeyan,7766858492,"49/3, Reddy Cross",2,3.6,09:00:00,22:00:00
+92,Saravana Bhavan,Sudhakar,9047236846,"99/16, Varma Cross",17,3.9,09:00:00,22:00:00
+93,FreshMenu,Ilango,9151988747,"K-689, Varman Street",3,4.9,09:00:00,22:00:00
+94,Anjappar,Rohit,9080780321,"15/13, Dwivedi Marg",6,3.9,09:00:00,22:00:00
+95,The Belgian Waffle Co,Jeevan,7794220669,"24, Chopra Colony",19,4.9,09:00:00,22:00:00
+96,Tea Time,Sarath,9953720913,"81/19, Patel Colony",1,5,09:00:00,22:00:00
+97,Hotel Gnanam,Hari Prasad,7090729588,"K-179, Pillai Marg",7,4.5,09:00:00,22:00:00
+98,Salem RR Biryani,Mohan,6736005426,"154, Suthar Cross",5,4.2,09:00:00,22:00:00
+99,Dindigul Thalappakatti,Anand,9074952075,"102, Tagore Road",10,4.1,09:00:00,22:00:00
+100,Hotel Sri Krishna,Sudhakar,6706004599,"R-172, Trivedi Cross",18,4.7,09:00:00,22:00:00
