@@ -44,8 +44,8 @@ This project is a SQL-based Food Delivery Database Management System developed u
 
 ## SQL Concepts Covered
 
-- DDL (Create Database, Create Table, View, Index)
-- DML (Insert, Update, Delete)
+- DDL 
+- DML 
 - Joins
 - Aggregate Functions
 - Group By & Having
